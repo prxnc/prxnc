@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "keymacro",
+  "version": "${version}",
+  "name": "Prxnc Mod",
+  "description": "Tasten-Makros mit Sequenzen, jeder beliebigen Taste und Item-Bedingung.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.keymacro.KeyMacroClient"]
+  },
+  "mixins": [
+    { "config": "keymacro.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
